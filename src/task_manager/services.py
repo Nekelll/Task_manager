@@ -1,4 +1,4 @@
-from .models import Task
+from models import Task
 
 
 def add_task(tasks: list, title: str) -> list:

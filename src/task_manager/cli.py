@@ -1,6 +1,6 @@
-from .services import add_task, get_tasks_by_status, sort_tasks
-from .storage import save_tasks, load_tasks
-from .utils import validate_stats
+from services import add_task, get_tasks_by_status, sort_tasks
+from storage import save_tasks, load_tasks
+from utils import validate_stats
 
 FILENAME = "data.json"
 
