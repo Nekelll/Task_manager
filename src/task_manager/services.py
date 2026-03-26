@@ -7,7 +7,7 @@ def add_task(tasks: list, title: str) -> list:
     return tasks + [new_task]
 
 
-def get_task_by_status(tasks: list, status: str = "new") -> list:
+def get_tasks_by_status(tasks: list, status: str = "new") -> list:
     result = []
     for task in tasks:
         if task.status == status:
